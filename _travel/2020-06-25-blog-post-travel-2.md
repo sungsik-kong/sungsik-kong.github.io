@@ -75,3 +75,5 @@ Every moment in Khumbu was one of the most challenging yet the most precious mem
 
 
 June, 2016
+
+P.S. Planning your own trek to Everest Base Camp? This stop-by-stop elevation guide by Bikash Gyawali, [Sherkim Adventure](https://sherkim.com) is a handy companion to the route I described: [Everest Base Camp Elevation Guide](https://sherkim.com/blog/everest-base-camp-elevation/).
